@@ -163,9 +163,25 @@ analytics:
 # Reading Files
 include:
   - .htaccess
-  - _pages
-  - files
 exclude:
+  # Hidden on 2026-12-27: the template's sample pages, posts and files.
+  # The homepage is index.html. The old pages are still in _pages.
+  - _pages
+  - _posts
+  - _talks
+  - _teaching
+  - _portfolio
+  - _publications
+  - files
+  - talkmap
+  - talkmap.py
+  - talkmap.ipynb
+  - talkmap_out.ipynb
+  - markdown_generator
+  - scripts
+  - README.md
+  - docker-compose.yaml
+  - _config_docker.yml
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache
@@ -222,16 +238,16 @@ kramdown:
 # These settings control the types of collections used by the template
 collections:
   teaching:
-    output: true
+    output: false
     permalink: /:collection/:path/
   publications:
-    output: true
+    output: false
     permalink: /:collection/:path/
   portfolio:
-    output: true
+    output: false
     permalink: /:collection/:path/
   talks:
-    output: true
+    output: false
     permalink: /:collection/:path/
 
 
