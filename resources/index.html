@@ -48,8 +48,11 @@ footer{background:var(--deep);color:#eef7f8}footer p{max-width:70ch;margin-top:1
 @media(max-width:900px){.controls{grid-template-columns:repeat(2,minmax(0,1fr))}.list>li{grid-template-columns:minmax(0,1fr)}.credit{grid-template-columns:minmax(0,1fr)}.credit .btn{justify-self:start}}
 @media(max-width:600px){nav.main{gap:0 14px}nav.main .logo{width:100%}nav.main a{font-size:15px}.controls{grid-template-columns:minmax(0,1fr)}dl div{grid-template-columns:92px minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+nav{position:relative}.menu{position:relative}.menu summary{list-style:none;cursor:pointer;font-weight:500;padding:9px 0;display:flex;align-items:center;gap:7px}.menu summary::-webkit-details-marker{display:none}.menu summary::after{content:"";width:7px;height:7px;border:solid;border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg)}.menu[open] summary::after{transform:translateY(2px) rotate(225deg)}.menu summary:hover{text-decoration:underline}.menu.here summary{text-decoration:underline;text-decoration-thickness:3px;text-decoration-color:#ff6f4e}.menu summary:focus-visible{outline:3px solid #ff6f4e;outline-offset:3px;border-radius:4px}
+.menu ul{position:absolute;z-index:9;top:100%;right:0;width:270px;margin:0;padding:8px;list-style:none;background:#fff;color:#10303f;border-radius:14px;box-shadow:0 10px 30px #10303f40}.menu li a{display:block;padding:10px 12px!important;border-radius:8px;line-height:1.35}.menu li a:hover,.menu li a[aria-current]{background:#ffe3cf;text-decoration:none}
+@media(max-width:600px){.menu summary{font-size:15px}.menu{position:static}.menu ul{left:max(5vw,20px);right:auto}}
 </style></head><body>
-<header><nav class="main" aria-label="Main"><a class="logo" href="/">ENDLS Lab</a><a href="/#research">Research</a><a href="/#about">About</a><a href="/#publications">Publications</a><a href="/#tools">Tools</a><a href="#top" aria-current="page">Resources</a><a href="/#contact">Contact</a></nav>
+<header><nav class="main" aria-label="Main"><a class="logo" href="/">ENDLS Lab</a><a href="/#research">Research</a><a href="/#about">About</a><a href="/#publications">Publications</a><a href="/#tools">Tools</a><details class="menu here"><summary>Resources</summary><ul><li><a href="/resources/" aria-current="page">Data for ageing research</a></li><li><a href="/resources/r-setup/">R setup for the LGCM workshop</a></li></ul></details><a href="/#contact">Contact</a></nav>
 <div class="lead" id="top"><h1>Data for ageing research</h1><p>46 studies and surveys in one place, with who is in them, which years they cover and how to get access. We link to each one and do not host any data.</p></div>
 <img class="scene" src="/images/hero.jpg" alt="Painting of a path at sunset, with people of different ages walking among trees"></header>
 <main>
@@ -76,4 +79,5 @@ $('count').textContent=n===items.length?'Showing all '+n:'Showing '+n+' of '+ite
 for(const i of ids)$(i).addEventListener('input',run);
 $('clear').addEventListener('click',()=>{for(const i of ids)$(i).value='';run();$('where').focus()});run()}
 </script>
+<script>{const m=document.querySelector('.menu');addEventListener('click',e=>{if(!m.contains(e.target)||e.target.closest('.menu a'))m.open=false});addEventListener('keydown',e=>{if(e.key==='Escape'&&m.open){m.open=false;m.querySelector('summary').focus()}})}</script>
 </body></html>
