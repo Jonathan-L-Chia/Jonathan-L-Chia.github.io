@@ -28,6 +28,7 @@ nav{position:relative}.menu{position:relative}.menu summary{list-style:none;curs
 .lead p{margin-top:14px;font-size:clamp(17px,1.5vw,20px);line-height:1.5;max-width:58ch}
 .watch{background:var(--deep);color:#eef7f8}
 video{display:block;width:100%;aspect-ratio:16/9;border-radius:14px;background:#000}
+.watch h2{margin-bottom:20px}.watch h2 span{font-size:17px;font-weight:500;letter-spacing:0;white-space:nowrap}.watch a{color:#ffb39e}
 .watch p{margin-top:16px;color:#c3d8de;max-width:70ch}
 .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin-top:32px}
 .steps li{border-top:3px solid var(--coral);padding-top:14px}.steps p{margin-top:8px;color:var(--soft)}
@@ -50,7 +51,7 @@ footer{background:var(--deep);color:#eef7f8}footer p{max-width:70ch;margin-top:1
 <header><nav class="main" aria-label="Main"><a class="logo" href="/">ENDLS Lab</a><a href="/#research">Research</a><a href="/#about">About</a><a href="/#publications">Publications</a><a href="/#tools">Tools</a><details class="menu here"><summary>Resources</summary><ul><li><a href="/resources/">Data for ageing research</a></li><li><a href="/resources/r-setup/" aria-current="page">R setup for the LGCM workshop</a></li></ul></details><a href="/#contact">Contact</a></nav>
 <div class="lead" id="top"><h1>Setting up R and RStudio</h1><p>Please do this before the workshop on latent growth curve modelling. Allow about 30 minutes. Both programs are free.</p></div></header>
 <main>
-<section class="band watch" aria-label="Video"><video id="film" controls playsinline preload="metadata" poster="poster.jpg" src="R_and_RStudio_setup_video.mp4"></video><p>Three minutes, with captions on screen. It covers Windows and Mac, from the first download to opening the workshop data.</p></section>
+<section class="band watch"><h2>Setup video <span>(voice: <a href="https://elevenlabs.io">elevenlabs.io</a>)</span></h2><video id="film" title="Setup video (voice: elevenlabs.io)" controls playsinline preload="metadata" poster="poster.jpg" src="R_and_RStudio_setup_video.mp4"></video><p>Three minutes, with captions on screen. It covers Windows and Mac, from the first download to opening the workshop data.</p></section>
 <section class="band"><h2>What you will do</h2><ol class="steps">
 <li><h3>1. Install R</h3><p>The program that does the calculations. Get it from <a href="https://cran.r-project.org">cran.r-project.org</a>.</p></li>
 <li><h3>2. Install RStudio</h3><p>The window you work in. Get it from <a href="https://posit.co/download/rstudio-desktop">posit.co/download/rstudio-desktop</a>. It needs Windows 11, or macOS 15 or later.</p></li>
